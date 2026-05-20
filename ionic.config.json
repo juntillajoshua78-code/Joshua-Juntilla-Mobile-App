@@ -1,0 +1,7 @@
+{
+  "name": "JoshuaJuntilla",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
